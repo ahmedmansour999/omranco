@@ -14,5 +14,14 @@
 .scope-item p { color: var(--gray); font-size: 1.1rem; line-height: 1.8; }
 
 @media (max-width: 768px) {
+  .expertise-content { padding: 60px 5%; }
+  .info-box { padding: 24px; border-radius: 18px; }
+  .info-box h2 { font-size: 1.6rem; margin-bottom: 18px; }
+  .data-table td { display: block; width: 100%; padding: 10px 0; }
+  .data-table strong { width: auto; margin-bottom: 6px; }
   .scope-grid { grid-template-columns: 1fr; }
+  .scope-section h2 { font-size: 1.8rem; margin-bottom: 24px; }
+  .scope-item { padding: 18px; border-right-width: 4px; }
+  .scope-item h3 { font-size: 1.2rem; }
+  .scope-item p { font-size: 1rem; }
 }
