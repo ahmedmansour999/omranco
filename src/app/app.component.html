@@ -1,0 +1,50 @@
+<nav class="navbar">
+  <div class="container flex">
+    <div class="logo">
+      <a routerLink="/"><img src="logo.jpeg" alt="عمرانكو جروب" style="height: 50px;"></a>
+    </div>
+    <ul class="nav-links">
+      <li><a routerLink="/">الرئيسية</a></li>
+      <li><a routerLink="/about">من نحن</a></li>
+      <li><a routerLink="/services">خدماتنا</a></li>
+      <li><a routerLink="/projects">مشاريعنا</a></li>
+      <li><a routerLink="/expertise">الملف الفني</a></li>
+      <li><a routerLink="/contact">اتصل بنا</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a routerLink="/login" class="btn btn-primary">تسجيل الدخول</a>
+    </div>
+  </div>
+</nav>
+
+<main style="padding-top: 80px;">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="footer" style="background: var(--secondary); padding: 80px 5%; color: var(--white); border-top: 1px solid rgba(255,255,255,0.05);">
+  <div class="container">
+    <div class="footer-grid" style="display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 50px;">
+      <div class="footer-brand">
+        <h2 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 15px;">عمرانكو جروب</h2>
+        <p style="opacity: 0.7; font-size: 1.1rem; max-width: 400px;">خبرة ممتدة وشراكات تبني المستقبل. نحن ملتزمون بأعلى معايير الجودة في كافة مشروعاتنا القومية والاستراتيجية.</p>
+      </div>
+      <div class="footer-links">
+        <h3 style="margin-bottom: 25px; border-bottom: 2px solid var(--primary); display: inline-block; padding-bottom: 5px;">روابط سريعة</h3>
+        <ul style="display: grid; gap: 10px;">
+          <li><a routerLink="/" fragment="hero">الرئيسية</a></li>
+          <li><a routerLink="/about">من نحن</a></li>
+          <li><a routerLink="/" fragment="services">خدماتنا</a></li>
+          <li><a routerLink="/expertise">الملف الفني</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact-info">
+        <h3 style="margin-bottom: 25px; border-bottom: 2px solid var(--primary); display: inline-block; padding-bottom: 5px;">التواصل الرسمي</h3>
+        <p style="opacity: 0.8; margin-bottom: 10px;">📍 الشيخ زايد، الجيزة</p>
+        <p style="opacity: 0.8; margin-bottom: 10px;">📜 سجل ضريبي: 780-323-695</p>
+      </div>
+    </div>
+    <div style="margin-top: 60px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.05); text-align: center; opacity: 0.5;">
+      <p>&copy; 2024 جميع الحقوق محفوظة لشركة عمرانكو جروب للمقاولات.</p>
+    </div>
+  </div>
+</footer>
