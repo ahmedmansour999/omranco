@@ -28,7 +28,7 @@
 }
 
 .logo-img {
-  height: 52px;
+  height: 75px;
   width: auto;
   border-radius: 10px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
@@ -263,6 +263,7 @@
 @media (max-width: 768px) {
   .navbar {
     position: static;
+    padding: 8px 0;
   }
 
   .nav-shell {
@@ -271,7 +272,8 @@
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    padding: 12px 5% 14px;
+    padding: 8px 4% 10px;
+    gap: 12px;
   }
   .app-main {
     padding-top: 0;
@@ -352,7 +354,18 @@
 
 @media (max-width: 480px) {
   .logo-img {
-    height: 44px;
+    height: 68px;
+    max-width: 260px;
+    width: auto;
+  }
+
+  .nav-shell {
+    padding: 6px 3.5% 8px;
+  }
+
+  .menu-toggle {
+    width: 42px;
+    height: 42px;
   }
 
   .nav-links a {
